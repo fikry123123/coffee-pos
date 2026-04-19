@@ -1,0 +1,19 @@
+# Konfigurasi Database (Jangan commit karena bisa berbeda di setiap komputer)
+config.php
+
+# Uploads (File user terlalu besar)
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
